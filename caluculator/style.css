@@ -1,0 +1,110 @@
+.calculator {
+  width: 320px;
+  background: #fef8f0; /* light cream background */
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(50, 50, 93, 0.1);
+}
+
+.grid-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 10px;
+}
+
+button.btn {
+  height: 50px;
+  font-size: 18px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+/* Number Buttons */
+button.btn.number {
+  background-color: #d0e8ff;
+  color: #003366;
+}
+
+/* Operator Buttons (+, −, ×, ÷, =) */
+button.btn.operator {
+  background-color: #ffcc80;
+  color: #663c00;
+}
+
+/* Clear, Delete or Other Special Buttons */
+button.btn.special {
+  background-color: #f8bbd0;
+  color: #880e4f;
+}
+
+#display {
+  height: 50px;
+  font-size: 24px;
+  margin-bottom: 10px;
+  background-color: #fff;
+  color: #1a1a1a;
+  border: 1px solid #ccc;
+  padding: 5px;
+  border-radius: 8px;
+}
+
+/* Dark mode */
+.dark-mode {
+  background-color: #121212;
+  color: #eee;
+}
+
+.dark-mode .calculator {
+  background-color: #1e1e1e;
+  border: 1px solid #333;
+}
+
+.dark-mode input,
+.dark-mode .btn {
+  border-color: #444;
+}
+
+/* Dark mode: Numbers */
+.dark-mode .btn.number {
+  background-color: #30506e;
+  color: #d0eaff;
+}
+
+/* Dark mode: Operators */
+.dark-mode .btn.operator {
+  background-color: #ffb74d;
+  color: #3e2723;
+}
+
+/* Dark mode: Specials */
+.dark-mode .btn.special {
+  background-color: #ab47bc;
+  color: #f3e5f5;
+}
+
+.glow {
+  box-shadow: 0 0 15px 3px rgba(255, 87, 34, 0.6); /* orange glow */
+  transition: box-shadow 0.3s ease;
+}
+
+body, .calculator, .btn, input, ul.list-group-item {
+  transition: all 0.3s ease;
+}
+
+.theme-btn {
+  background: none;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  outline: none;
+  padding: 5px;
+  transition: transform 0.2s ease;
+  color: #444;
+}
+
+.theme-btn:hover {
+  transform: scale(1.1);
+  color: #000;
+}
